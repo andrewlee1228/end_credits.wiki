@@ -23,4 +23,6 @@ Welcome to the end_credits wiki!
 
 ![1492592616312](https://github.com/andrewlee1228/end_credits/assets/14108523/e98a67bf-1269-4930-b828-21b39175240a)
 
+![fire](https://github.com/andrewlee1228/end_credits/assets/14108523/c4220029-bb33-454e-999b-8dbbcbe8b17e)
+
 
