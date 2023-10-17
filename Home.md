@@ -19,8 +19,8 @@ Welcome to the end_credits wiki!
 
 ![Icon-App-512x512](https://github.com/andrewlee1228/end_credits/assets/14108523/784273d2-1183-4fc4-88c6-087c6133e883)
 
-![image](https://github.com/andrewlee1228/end_credits/assets/14108523/25aa2747-6748-4939-821f-62f5a8f0ae67)
+![giphy](https://github.com/andrewlee1228/end_credits/assets/14108523/61c713e4-796d-409e-956d-914e8e2bb103)
 
-![image](https://github.com/andrewlee1228/end_credits/assets/14108523/33eb32c9-ba6d-446b-abb0-dc875a0722c5)
+![1492592616312](https://github.com/andrewlee1228/end_credits/assets/14108523/e98a67bf-1269-4930-b828-21b39175240a)
 
 
