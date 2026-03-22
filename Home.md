@@ -41,4 +41,7 @@ Welcome to the end_credits wiki!
 
 ![IMG_9506](https://github.com/user-attachments/assets/e634487f-913a-476d-9aaa-afdf9886a4e7)
 
+![IMG_9506](https://github.com/user-attachments/assets/28667c07-b7c2-4348-be89-51199327e73a)
+
+
 
