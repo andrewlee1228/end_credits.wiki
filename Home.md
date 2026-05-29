@@ -44,4 +44,6 @@ Welcome to the end_credits wiki!
 ![IMG_9506](https://github.com/andrewlee1228/end_credits/assets/14108523/28667c07-b7c2-4348-be89-51199327e73a)
 
 
+![IMG_9506](https://github.com/andrewlee1228/end_credits/assets/4f8b4de2-cfb3-40db-8215-c437a29b3d90)
+
 
