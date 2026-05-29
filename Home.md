@@ -46,4 +46,8 @@ Welcome to the end_credits wiki!
 
 ![IMG_9506](https://github.com/andrewlee1228/end_credits/assets/4f8b4de2-cfb3-40db-8215-c437a29b3d90)
 
+<img width="160" height="160" alt="melon" src="https://github.com/user-attachments/assets/7a69ee3c-8a43-4d50-ba97-6ce4a27a7512" />
+
+![IMG_123123](https://github.com/andrewlee1228/end_credits/assets/14108523/599938574-7a69ee3c-8a43-4d50-ba97-6ce4a27a7512)
+
 
